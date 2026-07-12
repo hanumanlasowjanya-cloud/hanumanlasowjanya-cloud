@@ -4,67 +4,80 @@
 
 🎓 MCA Graduate
 
-📊 Aspiring Data Analyst & Data Engineer
+📊 Data Analyst | Python Developer | SQL | Power BI | Streamlit
 
-💻 Skilled in Python, SQL, Excel, Power BI, Pandas, NumPy, and Machine Learning
+💻 Skilled in Python, SQL, Excel, Power BI, Pandas, NumPy, Selenium, and Machine Learning.
 
-🌱 Currently learning advanced Data Analytics and Data Engineering concepts
+🌱 Building end-to-end Data Analytics projects using Python, SQL, Power BI, Selenium, Streamlit, and Automation.
 
 ---
 
 ## Technical Skills
 
-### Programming
+### Languages
 - Python
 - SQL
 
 ### Data Analysis
 - Pandas
 - NumPy
+- Excel
+- Power BI
 
 ### Data Visualization
-- Power BI
-- Excel
 - Matplotlib
+- Plotly
+- Streamlit
 
 ### Machine Learning
 - Scikit-learn
 - Classification
 - Regression
-- Clustering
 
 ### Tools
+- Git
 - GitHub
 - Jupyter Notebook
-- Streamlit
+- Selenium
+- Windows Task Scheduler
 
 ---
 
-## Featured Projects
+## 🚀 Featured Projects
 
-### Customer Loan Prediction
-Machine Learning project to predict loan approvals using customer information.
+### 📈 [Amazon Price Tracker](https://github.com/hanumanlasowjanya-cloud/amazon-price-tracking-project)
 
-### Amazon Price Tracker
-Web scraping application for tracking Amazon product prices and ratings.
+End-to-end Amazon Price Tracker built with Selenium, Python, Excel, and Streamlit. Tracks historical prices, automates daily updates, and provides interactive dashboards for price analysis.
 
-### Sales Data Analysis Dashboard
-Interactive dashboard for analyzing sales performance and business KPIs.
+---
+
+### 🗄 [SQL Retail Sales Analysis](https://github.com/hanumanlasowjanya-cloud/SQL_Retail_Sales_Analysis)
+
+Retail sales analysis project demonstrating SQL joins, CTEs, window functions, aggregations, and business insights.
+
+---
+
+### 📊 [Sales Dashboard](https://github.com/hanumanlasowjanya-cloud/sales_dashboard)
+
+Interactive sales analytics dashboard built with Python and Streamlit for visualizing KPIs, revenue trends, and business performance.
+
+---
+
+### 🤖 [Customer Loan Prediction](https://github.com/hanumanlasowjanya-cloud/customer-loan-prediction)
+
+Machine Learning project that predicts loan approvals using Python, Pandas, Scikit-learn, and Streamlit.
 
 ---
 
 ## Education
 
-Master of Computer Applications (MCA)
+**Master of Computer Applications (MCA)**
 
 Aurora's PG College
 
 ---
 
-## Contact
+## Connect with Me
 
-📧 hanumanlasowjanya@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/sowjanya-hanumanla-949298290
-
-
+💼 LinkedIn:  
+https://www.linkedin.com/in/sowjanya-hanumanla-949298290
